@@ -1,5 +1,7 @@
 # Portafolio — John Valencia
 
+[![Revisar HTML](https://github.com/Hitix610/Hitix610.github.io/actions/workflows/revisar.yml/badge.svg?branch=main)](https://github.com/Hitix610/Hitix610.github.io/actions/workflows/revisar.yml)
+
 Portafolio personal basado en la plantilla académica, construido con HTML, CSS y JavaScript. No requiere instalar dependencias.
 
 ## Proyectos
